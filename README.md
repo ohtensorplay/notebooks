@@ -1,8 +1,8 @@
 # TensorPlay Academy Notebooks
 
-Official interactive Jupyter, Google Colab, and ModelScope notebooks for **[TensorPlay Academy](https://www.tensorplay.cn/learn/)** — covering all **27 flagship courses** across TensorPlay Core (P10 / TPX / Stax / NN), Stax Gen-3 Compiler & Triton/CuTe kernels, large-model training/inference/RL (`megaTrain`, `megaInfer`, `megaRL`), PrivateUse1 heterogeneous backends, and quantization/edge deployment.
+Official interactive Jupyter, Google Colab, and ModelScope notebooks for **[TensorPlay Academy](https://www.tensorplay.cn/learn/)** — covering all **8 flagship courses and 40 interactive lessons** across TensorPlay Core (P10 / TPX / Stax / NN), Stax Gen-3 Compiler & Triton/CuTe kernels, large-model training/inference/RL (`megaTrain`, `MegaInfer`, `megaRL`), PrivateUse1 heterogeneous backends, quantization/edge deployment, building Transformers from scratch, SoulPlay-27B post-training & multi-device deployment, and LLM inference profiling & production ops.
 
-**[TensorPlay 学院](https://www.tensorplay.cn/zh-CN/learn/)** 官方交互式实验手册仓库。全部 27 份 `.ipynb` 均遵循 nbformat 4.5 规范，包含渐进式原理解析、常见踩坑演示、环境校验、分步可运行实验、带断言自测的动手挑战（含参考答案）以及课后自测题。
+**[TensorPlay 学院](https://www.tensorplay.cn/zh-CN/learn/)** 官方交互式实验手册仓库。全部 **8 门系统课程、40 份 `.ipynb`** 均遵循 nbformat 4.5 规范，包含渐进式原理解析、常见踩坑演示、环境校验、分步可运行实验、带断言自测的动手挑战（含参考答案）以及课后自测题。
 
 ---
 
@@ -37,16 +37,16 @@ jupyter lab academy/
 
 ---
 
-## Academy Curriculum Index / 学院课程手册目录
+## Academy Curriculum Index / 学院系统课程目录（8 门课程 · 40 节实验）
 
 ### 01 · 30 分钟快速上手 TensorPlay 核心框架 / 30-Minute TensorPlay Core Quickstart
 
-从环境安装、张量内存与视图共享，到显式图自动微分、完整训练闭环与四层架构追踪。  
-*Go from setup and zero-copy tensor views to explicit-DAG autograd, full training loops, and four-layer tracing.*
+从安装运行、张量视图与自动微分，到完整训练闭环与四层架构认知，零门槛上手。  
+*Go from install and zero-copy tensor views to autograd, full training loops, and the four-layer architecture.*
 
-> **学习路径页 / Track Overview**: [中文](https://www.tensorplay.cn/zh-CN/learn/paths/core-quickstart/) · [English](https://www.tensorplay.cn/learn/paths/core-quickstart/)
+> **课程大纲页 / Course Syllabus**: [中文](https://www.tensorplay.cn/zh-CN/learn/paths/core-quickstart/) · [English](https://www.tensorplay.cn/learn/paths/core-quickstart/)
 
-| 编号 | 课程 Notebook / Course | 一键云端打开 / Cloud Launch | 在线实训页 / Studio |
+| 编号 | 课时 Notebook / Lesson | 一键云端打开 / Cloud Launch | 在线实训页 / Studio |
 | :--- | :--- | :---: | :---: |
 | `01.1` | [安装与首次运行验证](academy/install-and-verify.ipynb)<br/><sub>Installation & First-Run Verification</sub> | [![Open in Colab](https://www.tensorplay.cn/assets/badges/open-in-colab.svg)](https://colab.research.google.com/github/ohtensorplay/notebooks/blob/main/academy/install-and-verify.ipynb) [![Open in ModelScope](https://www.tensorplay.cn/assets/badges/open-in-modelscope.svg)](https://modelscope.cn/notebook/share/import?url=https%3A%2F%2Fwww.tensorplay.cn%2Fnotebooks%2Finstall-and-verify.ipynb) | [中文](https://www.tensorplay.cn/zh-CN/learn/courses/install-and-verify/) · [EN](https://www.tensorplay.cn/learn/courses/install-and-verify/) |
 | `01.2` | [张量内存模型与视图共享](academy/tensor-autograd-basics.ipynb)<br/><sub>Tensor Memory Model, Views & Autograd</sub> | [![Open in Colab](https://www.tensorplay.cn/assets/badges/open-in-colab.svg)](https://colab.research.google.com/github/ohtensorplay/notebooks/blob/main/academy/tensor-autograd-basics.ipynb) [![Open in ModelScope](https://www.tensorplay.cn/assets/badges/open-in-modelscope.svg)](https://modelscope.cn/notebook/share/import?url=https%3A%2F%2Fwww.tensorplay.cn%2Fnotebooks%2Ftensor-autograd-basics.ipynb) | [中文](https://www.tensorplay.cn/zh-CN/learn/courses/tensor-autograd-basics/) · [EN](https://www.tensorplay.cn/learn/courses/tensor-autograd-basics/) |
@@ -56,12 +56,12 @@ jupyter lab academy/
 
 ### 02 · Stax Gen-3 编译器与算子底层进阶 / Stax Gen-3 Compiler & Kernel Internals
 
-深入 GraphCore 捕获、PEP 523 零帧分发、AOT 最小割重计算、Triton / 持久协作巨核与自定义算子契约。  
-*Master GraphCore capture, PEP 523 zero-frame dispatch, AOT min-cut rematerialization, Triton/persistent megakernels, and custom ops.*
+深入图捕获与守卫、AOT 最小割重算、算子融合、持久协作巨核与自定义算子扩展。  
+*Master graph capture and guards, AOT min-cut rematerialization, kernel fusion, persistent megakernels, and custom ops.*
 
-> **学习路径页 / Track Overview**: [中文](https://www.tensorplay.cn/zh-CN/learn/paths/stax-compiler-kernels/) · [English](https://www.tensorplay.cn/learn/paths/stax-compiler-kernels/)
+> **课程大纲页 / Course Syllabus**: [中文](https://www.tensorplay.cn/zh-CN/learn/paths/stax-compiler-kernels/) · [English](https://www.tensorplay.cn/learn/paths/stax-compiler-kernels/)
 
-| 编号 | 课程 Notebook / Course | 一键云端打开 / Cloud Launch | 在线实训页 / Studio |
+| 编号 | 课时 Notebook / Lesson | 一键云端打开 / Cloud Launch | 在线实训页 / Studio |
 | :--- | :--- | :---: | :---: |
 | `02.1` | [tp.compile 上手：PEP 523 零帧分发、守卫与 Graph Break](academy/tp-compile-and-guards.ipynb)<br/><sub>tp.compile Essentials: PEP 523 Capture, Guards & Graph Breaks</sub> | [![Open in Colab](https://www.tensorplay.cn/assets/badges/open-in-colab.svg)](https://colab.research.google.com/github/ohtensorplay/notebooks/blob/main/academy/tp-compile-and-guards.ipynb) [![Open in ModelScope](https://www.tensorplay.cn/assets/badges/open-in-modelscope.svg)](https://modelscope.cn/notebook/share/import?url=https%3A%2F%2Fwww.tensorplay.cn%2Fnotebooks%2Ftp-compile-and-guards.ipynb) | [中文](https://www.tensorplay.cn/zh-CN/learn/courses/tp-compile-and-guards/) · [EN](https://www.tensorplay.cn/learn/courses/tp-compile-and-guards/) |
 | `02.2` | [AOT 自动微分、最小割重计算与 IR 降级](academy/aot-autograd-and-mincut.ipynb)<br/><sub>AOT Autograd, Min-Cut Rematerialization & IR Lowering</sub> | [![Open in Colab](https://www.tensorplay.cn/assets/badges/open-in-colab.svg)](https://colab.research.google.com/github/ohtensorplay/notebooks/blob/main/academy/aot-autograd-and-mincut.ipynb) [![Open in ModelScope](https://www.tensorplay.cn/assets/badges/open-in-modelscope.svg)](https://modelscope.cn/notebook/share/import?url=https%3A%2F%2Fwww.tensorplay.cn%2Fnotebooks%2Faot-autograd-and-mincut.ipynb) | [中文](https://www.tensorplay.cn/zh-CN/learn/courses/aot-autograd-and-mincut/) · [EN](https://www.tensorplay.cn/learn/courses/aot-autograd-and-mincut/) |
@@ -72,12 +72,12 @@ jupyter lab academy/
 
 ### 03 · 大模型训推与强化学习实战（Mega 生态） / LLM Training, Serving & Async RL (Mega Ecosystem)
 
-一条龙实战现代大模型原语、megaTrain 5D 并行与 MoE、MegaInfer Day-0 与 VMM KV、megaRL 异步 GRPO。  
-*End-to-end practice across LLM attention primitives, megaTrain 5D/MoE training, MegaInfer Day-0 VMM serving, and megaRL async GRPO.*
+全流程实战现代大模型注意力原语、megaTrain 5D 并行与 MoE、MegaInfer 极速推理及 megaRL 异步 GRPO。  
+*Hands-on practice across modern LLM attention, megaTrain 5D/MoE training, MegaInfer Day-0 serving, and megaRL async GRPO.*
 
-> **学习路径页 / Track Overview**: [中文](https://www.tensorplay.cn/zh-CN/learn/paths/mega-llm-train-infer-rl/) · [English](https://www.tensorplay.cn/learn/paths/mega-llm-train-infer-rl/)
+> **课程大纲页 / Course Syllabus**: [中文](https://www.tensorplay.cn/zh-CN/learn/paths/mega-llm-train-infer-rl/) · [English](https://www.tensorplay.cn/learn/paths/mega-llm-train-infer-rl/)
 
-| 编号 | 课程 Notebook / Course | 一键云端打开 / Cloud Launch | 在线实训页 / Studio |
+| 编号 | 课时 Notebook / Lesson | 一键云端打开 / Cloud Launch | 在线实训页 / Studio |
 | :--- | :--- | :---: | :---: |
 | `03.1` | [现代大模型原语：RMSNorm、RoPE、GQA、MLA 与块稀疏注意力](academy/modern-llm-primitives.ipynb)<br/><sub>Modern LLM Primitives: RMSNorm, RoPE, GQA, MLA & Block-Sparse Attention</sub> | [![Open in Colab](https://www.tensorplay.cn/assets/badges/open-in-colab.svg)](https://colab.research.google.com/github/ohtensorplay/notebooks/blob/main/academy/modern-llm-primitives.ipynb) [![Open in ModelScope](https://www.tensorplay.cn/assets/badges/open-in-modelscope.svg)](https://modelscope.cn/notebook/share/import?url=https%3A%2F%2Fwww.tensorplay.cn%2Fnotebooks%2Fmodern-llm-primitives.ipynb) | [中文](https://www.tensorplay.cn/zh-CN/learn/courses/modern-llm-primitives/) · [EN](https://www.tensorplay.cn/learn/courses/modern-llm-primitives/) |
 | `03.2` | [megaTrain 声明式预训练与 SFT：Token 打包与断点续跑](academy/megatrain-quickstart.ipynb)<br/><sub>megaTrain Declarative Pretraining & SFT: Token Packing & Checkpoints</sub> | [![Open in Colab](https://www.tensorplay.cn/assets/badges/open-in-colab.svg)](https://colab.research.google.com/github/ohtensorplay/notebooks/blob/main/academy/megatrain-quickstart.ipynb) [![Open in ModelScope](https://www.tensorplay.cn/assets/badges/open-in-modelscope.svg)](https://modelscope.cn/notebook/share/import?url=https%3A%2F%2Fwww.tensorplay.cn%2Fnotebooks%2Fmegatrain-quickstart.ipynb) | [中文](https://www.tensorplay.cn/zh-CN/learn/courses/megatrain-quickstart/) · [EN](https://www.tensorplay.cn/learn/courses/megatrain-quickstart/) |
@@ -88,12 +88,12 @@ jupyter lab academy/
 
 ### 04 · 国产异构算力与 C11 Stable ABI 实战 / Domestic Accelerators & C11 Stable ABI
 
-吃透 128 位无锁分发器与 84 符号纯 C11 Stable ABI，实战 PrivateUse1 插件及 MetaX、昇腾、寒武纪、MUSA、GCU 接入。  
-*Master 128-bit lock-free dispatch, the 84-symbol pure C11 Stable ABI, PrivateUse1 plugin development, and domestic accelerator deployment.*
+吃透 128 位分发器与纯 C11 Stable ABI，实战 PrivateUse1 插件开发及五大国产加速卡接入验证。  
+*Master 128-bit dispatch, the pure C11 Stable ABI, PrivateUse1 plugin bring-up, and five domestic accelerator backends.*
 
-> **学习路径页 / Track Overview**: [中文](https://www.tensorplay.cn/zh-CN/learn/paths/heterogeneous-c11-abi/) · [English](https://www.tensorplay.cn/learn/paths/heterogeneous-c11-abi/)
+> **课程大纲页 / Course Syllabus**: [中文](https://www.tensorplay.cn/zh-CN/learn/paths/heterogeneous-c11-abi/) · [English](https://www.tensorplay.cn/learn/paths/heterogeneous-c11-abi/)
 
-| 编号 | 课程 Notebook / Course | 一键云端打开 / Cloud Launch | 在线实训页 / Studio |
+| 编号 | 课时 Notebook / Lesson | 一键云端打开 / Cloud Launch | 在线实训页 / Studio |
 | :--- | :--- | :---: | :---: |
 | `04.1` | [128 位无锁分发器与 84 符号纯 C11 Stable ABI 架构](academy/dispatcher-and-c11-abi.ipynb)<br/><sub>128-Bit Lock-Free Dispatcher & 84-Symbol Pure C11 Stable ABI</sub> | [![Open in Colab](https://www.tensorplay.cn/assets/badges/open-in-colab.svg)](https://colab.research.google.com/github/ohtensorplay/notebooks/blob/main/academy/dispatcher-and-c11-abi.ipynb) [![Open in ModelScope](https://www.tensorplay.cn/assets/badges/open-in-modelscope.svg)](https://modelscope.cn/notebook/share/import?url=https%3A%2F%2Fwww.tensorplay.cn%2Fnotebooks%2Fdispatcher-and-c11-abi.ipynb) | [中文](https://www.tensorplay.cn/zh-CN/learn/courses/dispatcher-and-c11-abi/) · [EN](https://www.tensorplay.cn/learn/courses/dispatcher-and-c11-abi/) |
 | `04.2` | [从零开发一个 PrivateUse1 树外硬件后端插件](academy/privateuse1-backend-dev.ipynb)<br/><sub>Build a PrivateUse1 Out-of-Tree Hardware Backend Plugin</sub> | [![Open in Colab](https://www.tensorplay.cn/assets/badges/open-in-colab.svg)](https://colab.research.google.com/github/ohtensorplay/notebooks/blob/main/academy/privateuse1-backend-dev.ipynb) [![Open in ModelScope](https://www.tensorplay.cn/assets/badges/open-in-modelscope.svg)](https://modelscope.cn/notebook/share/import?url=https%3A%2F%2Fwww.tensorplay.cn%2Fnotebooks%2Fprivateuse1-backend-dev.ipynb) | [中文](https://www.tensorplay.cn/zh-CN/learn/courses/privateuse1-backend-dev/) · [EN](https://www.tensorplay.cn/learn/courses/privateuse1-backend-dev/) |
@@ -103,18 +103,61 @@ jupyter lab academy/
 
 ### 05 · 低比特量化与端侧 .play v2 部署实战 / Low-Bit Quantization & .play v2 Edge Deployment
 
-覆盖 tensorplay.ao PTQ/QAT、W4A16/FP8/NVFP4 权重量化、Stax × TensorRT v0.4.0、零 Python .play v2 端侧与前沿领域套件。  
-*Master tensorplay.ao PTQ/QAT, W4A16/FP8/NVFP4 quantization, Stax × TensorRT v0.4.0, zero-Python .play v2 edge binaries, and frontier suites.*
+覆盖 tensorplay.ao 量化、W4A16/FP8/NVFP4 压缩、TensorRT 混合编译、零 Python .play v2 端侧及前沿科学套件。  
+*Cover tensorplay.ao quantization, W4A16/FP8/NVFP4 compression, TensorRT co-compilation, .play v2 edge deployment, and frontier suites.*
 
-> **学习路径页 / Track Overview**: [中文](https://www.tensorplay.cn/zh-CN/learn/paths/quantization-edge-deploy/) · [English](https://www.tensorplay.cn/learn/paths/quantization-edge-deploy/)
+> **课程大纲页 / Course Syllabus**: [中文](https://www.tensorplay.cn/zh-CN/learn/paths/quantization-edge-deploy/) · [English](https://www.tensorplay.cn/learn/paths/quantization-edge-deploy/)
 
-| 编号 | 课程 Notebook / Course | 一键云端打开 / Cloud Launch | 在线实训页 / Studio |
+| 编号 | 课时 Notebook / Lesson | 一键云端打开 / Cloud Launch | 在线实训页 / Studio |
 | :--- | :--- | :---: | :---: |
 | `05.1` | [tensorplay.ao 量化三步法：动态量化、静态 PTQ 与 QAT](academy/ao-quantization-workflows.ipynb)<br/><sub>tensorplay.ao Quantization Workflows: Dynamic, Static PTQ & QAT</sub> | [![Open in Colab](https://www.tensorplay.cn/assets/badges/open-in-colab.svg)](https://colab.research.google.com/github/ohtensorplay/notebooks/blob/main/academy/ao-quantization-workflows.ipynb) [![Open in ModelScope](https://www.tensorplay.cn/assets/badges/open-in-modelscope.svg)](https://modelscope.cn/notebook/share/import?url=https%3A%2F%2Fwww.tensorplay.cn%2Fnotebooks%2Fao-quantization-workflows.ipynb) | [中文](https://www.tensorplay.cn/zh-CN/learn/courses/ao-quantization-workflows/) · [EN](https://www.tensorplay.cn/learn/courses/ao-quantization-workflows/) |
 | `05.2` | [大模型低比特权重量化：AWQ INT4、FP8 与 Blackwell NVFP4](academy/w4a16-fp8-nvfp4-llm.ipynb)<br/><sub>LLM Low-Bit Weight Quantization: AWQ INT4, FP8 & Blackwell NVFP4</sub> | [![Open in Colab](https://www.tensorplay.cn/assets/badges/open-in-colab.svg)](https://colab.research.google.com/github/ohtensorplay/notebooks/blob/main/academy/w4a16-fp8-nvfp4-llm.ipynb) [![Open in ModelScope](https://www.tensorplay.cn/assets/badges/open-in-modelscope.svg)](https://modelscope.cn/notebook/share/import?url=https%3A%2F%2Fwww.tensorplay.cn%2Fnotebooks%2Fw4a16-fp8-nvfp4-llm.ipynb) | [中文](https://www.tensorplay.cn/zh-CN/learn/courses/w4a16-fp8-nvfp4-llm/) · [EN](https://www.tensorplay.cn/learn/courses/w4a16-fp8-nvfp4-llm/) |
 | `05.3` | [Stax × TensorRT v0.4.0 混合编译与 RL 原地 Runner.refit](academy/tensorrt-v04-hybrid.ipynb)<br/><sub>Stax × TensorRT v0.4.0 Hybrid Co-Compilation & In-Place Runner.refit</sub> | [![Open in Colab](https://www.tensorplay.cn/assets/badges/open-in-colab.svg)](https://colab.research.google.com/github/ohtensorplay/notebooks/blob/main/academy/tensorrt-v04-hybrid.ipynb) [![Open in ModelScope](https://www.tensorplay.cn/assets/badges/open-in-modelscope.svg)](https://modelscope.cn/notebook/share/import?url=https%3A%2F%2Fwww.tensorplay.cn%2Fnotebooks%2Ftensorrt-v04-hybrid.ipynb) | [中文](https://www.tensorplay.cn/zh-CN/learn/courses/tensorrt-v04-hybrid/) · [EN](https://www.tensorplay.cn/learn/courses/tensorrt-v04-hybrid/) |
 | `05.4` | [零 Python 端侧部署：.play v2 容器与 ARM64 NEON 推理](academy/play-v2-edge-deployment.ipynb)<br/><sub>Zero-Python Edge Deployment: .play v2 Archives & ARM64 NEON</sub> | [![Open in Colab](https://www.tensorplay.cn/assets/badges/open-in-colab.svg)](https://colab.research.google.com/github/ohtensorplay/notebooks/blob/main/academy/play-v2-edge-deployment.ipynb) [![Open in ModelScope](https://www.tensorplay.cn/assets/badges/open-in-modelscope.svg)](https://modelscope.cn/notebook/share/import?url=https%3A%2F%2Fwww.tensorplay.cn%2Fnotebooks%2Fplay-v2-edge-deployment.ipynb) | [中文](https://www.tensorplay.cn/zh-CN/learn/courses/play-v2-edge-deployment/) · [EN](https://www.tensorplay.cn/learn/courses/play-v2-edge-deployment/) |
 | `05.5` | [延伸领域实验：可解释性 lumen、脉冲神经网络 SNN 与量子模拟](academy/lumen-and-frontier-suites.ipynb)<br/><sub>Frontier Domain Suites: lumen Interpretability, SNN & Quantum Simulation</sub> | [![Open in Colab](https://www.tensorplay.cn/assets/badges/open-in-colab.svg)](https://colab.research.google.com/github/ohtensorplay/notebooks/blob/main/academy/lumen-and-frontier-suites.ipynb) [![Open in ModelScope](https://www.tensorplay.cn/assets/badges/open-in-modelscope.svg)](https://modelscope.cn/notebook/share/import?url=https%3A%2F%2Fwww.tensorplay.cn%2Fnotebooks%2Flumen-and-frontier-suites.ipynb) | [中文](https://www.tensorplay.cn/zh-CN/learn/courses/lumen-and-frontier-suites/) · [EN](https://www.tensorplay.cn/learn/courses/lumen-and-frontier-suites/) |
+
+### 06 · 从零手写 Transformer 与小模型预训练 / Build a Transformer & Mini-LLM from Scratch
+
+亲手写出字节级 BPE 分词器、多头因果注意力与 KV 缓存、Pre-RMSNorm + SwiGLU 解码器及完整预训练与核采样闭环。  
+*Hand-code a byte-level BPE tokenizer, multi-head causal attention with KV cache, a Pre-RMSNorm + SwiGLU decoder, and a complete pretraining and sampling loop.*
+
+> **课程大纲页 / Course Syllabus**: [中文](https://www.tensorplay.cn/zh-CN/learn/paths/transformer-from-scratch/) · [English](https://www.tensorplay.cn/learn/paths/transformer-from-scratch/)
+
+| 编号 | 课时 Notebook / Lesson | 一键云端打开 / Cloud Launch | 在线实训页 / Studio |
+| :--- | :--- | :---: | :---: |
+| `06.1` | [词元化与嵌入层：从 UTF-8 字节对到词表映射](academy/bpe-tokenizer-and-embeddings.ipynb)<br/><sub>Tokenization & Embeddings: From UTF-8 Byte Pairs to Vocab Lookup</sub> | [![Open in Colab](https://www.tensorplay.cn/assets/badges/open-in-colab.svg)](https://colab.research.google.com/github/ohtensorplay/notebooks/blob/main/academy/bpe-tokenizer-and-embeddings.ipynb) [![Open in ModelScope](https://www.tensorplay.cn/assets/badges/open-in-modelscope.svg)](https://modelscope.cn/notebook/share/import?url=https%3A%2F%2Fwww.tensorplay.cn%2Fnotebooks%2Fbpe-tokenizer-and-embeddings.ipynb) | [中文](https://www.tensorplay.cn/zh-CN/learn/courses/bpe-tokenizer-and-embeddings/) · [EN](https://www.tensorplay.cn/learn/courses/bpe-tokenizer-and-embeddings/) |
+| `06.2` | [手写因果自注意力、多头投影与 KV 缓存](academy/causal-self-attention-kv.ipynb)<br/><sub>Hand-Coding Causal Self-Attention, Multi-Head Projections & KV Cache</sub> | [![Open in Colab](https://www.tensorplay.cn/assets/badges/open-in-colab.svg)](https://colab.research.google.com/github/ohtensorplay/notebooks/blob/main/academy/causal-self-attention-kv.ipynb) [![Open in ModelScope](https://www.tensorplay.cn/assets/badges/open-in-modelscope.svg)](https://modelscope.cn/notebook/share/import?url=https%3A%2F%2Fwww.tensorplay.cn%2Fnotebooks%2Fcausal-self-attention-kv.ipynb) | [中文](https://www.tensorplay.cn/zh-CN/learn/courses/causal-self-attention-kv/) · [EN](https://www.tensorplay.cn/learn/courses/causal-self-attention-kv/) |
+| `06.3` | [拼装完整解码器：Pre-Norm、SwiGLU 与残差缩放](academy/mini-gpt-architecture.ipynb)<br/><sub>Assembling a Modern Decoder: Pre-RMSNorm, SwiGLU & Residual Scaling</sub> | [![Open in Colab](https://www.tensorplay.cn/assets/badges/open-in-colab.svg)](https://colab.research.google.com/github/ohtensorplay/notebooks/blob/main/academy/mini-gpt-architecture.ipynb) [![Open in ModelScope](https://www.tensorplay.cn/assets/badges/open-in-modelscope.svg)](https://modelscope.cn/notebook/share/import?url=https%3A%2F%2Fwww.tensorplay.cn%2Fnotebooks%2Fmini-gpt-architecture.ipynb) | [中文](https://www.tensorplay.cn/zh-CN/learn/courses/mini-gpt-architecture/) · [EN](https://www.tensorplay.cn/learn/courses/mini-gpt-architecture/) |
+| `06.4` | [小模型预训练、困惑度评估与采样解码](academy/pretrain-and-sampling.ipynb)<br/><sub>Mini-LLM Pretraining, Perplexity Evaluation & Sampling Decoding</sub> | [![Open in Colab](https://www.tensorplay.cn/assets/badges/open-in-colab.svg)](https://colab.research.google.com/github/ohtensorplay/notebooks/blob/main/academy/pretrain-and-sampling.ipynb) [![Open in ModelScope](https://www.tensorplay.cn/assets/badges/open-in-modelscope.svg)](https://modelscope.cn/notebook/share/import?url=https%3A%2F%2Fwww.tensorplay.cn%2Fnotebooks%2Fpretrain-and-sampling.ipynb) | [中文](https://www.tensorplay.cn/zh-CN/learn/courses/pretrain-and-sampling/) · [EN](https://www.tensorplay.cn/learn/courses/pretrain-and-sampling/) |
+
+### 07 · SoulPlay-27B 情感模型后训练与多端部署 / SoulPlay-27B Post-Training & Multi-Device Deployment
+
+以开源 27B 双语多模态情感模型 SoulPlay-27B 为工程蓝本，系统拆解多轮掩码 SFT、LoRA 低秩微调与权重合并、DPO 偏好对齐与双盲情商评测、mmproj 视觉融合及多端私密部署。  
+*Using the Apache-2.0 bilingual multimodal companion model SoulPlay-27B as a concrete engineering blueprint, walk through multi-turn masked SFT, LoRA fine-tuning and weight merging, DPO preference alignment with dual-blind EQ evaluation, mmproj vision fusion, and private multi-device deployment.*
+
+> **课程大纲页 / Course Syllabus**: [中文](https://www.tensorplay.cn/zh-CN/learn/paths/soulplay-posttrain-deploy/) · [English](https://www.tensorplay.cn/learn/paths/soulplay-posttrain-deploy/)
+
+| 编号 | 课时 Notebook / Lesson | 一键云端打开 / Cloud Launch | 在线实训页 / Studio |
+| :--- | :--- | :---: | :---: |
+| `07.1` | [高质量对话语料构造与多轮掩码 SFT](academy/soulplay-data-and-sft.ipynb)<br/><sub>High-Quality Dialogue Curation & Multi-Turn Masked SFT</sub> | [![Open in Colab](https://www.tensorplay.cn/assets/badges/open-in-colab.svg)](https://colab.research.google.com/github/ohtensorplay/notebooks/blob/main/academy/soulplay-data-and-sft.ipynb) [![Open in ModelScope](https://www.tensorplay.cn/assets/badges/open-in-modelscope.svg)](https://modelscope.cn/notebook/share/import?url=https%3A%2F%2Fwww.tensorplay.cn%2Fnotebooks%2Fsoulplay-data-and-sft.ipynb) | [中文](https://www.tensorplay.cn/zh-CN/learn/courses/soulplay-data-and-sft/) · [EN](https://www.tensorplay.cn/learn/courses/soulplay-data-and-sft/) |
+| `07.2` | [显存受限微调：LoRA 低秩适配与权重合并](academy/lora-and-qlora-tuning.ipynb)<br/><sub>Memory-Efficient Fine-Tuning: LoRA Low-Rank Adaptation & Weight Merging</sub> | [![Open in Colab](https://www.tensorplay.cn/assets/badges/open-in-colab.svg)](https://colab.research.google.com/github/ohtensorplay/notebooks/blob/main/academy/lora-and-qlora-tuning.ipynb) [![Open in ModelScope](https://www.tensorplay.cn/assets/badges/open-in-modelscope.svg)](https://modelscope.cn/notebook/share/import?url=https%3A%2F%2Fwww.tensorplay.cn%2Fnotebooks%2Flora-and-qlora-tuning.ipynb) | [中文](https://www.tensorplay.cn/zh-CN/learn/courses/lora-and-qlora-tuning/) · [EN](https://www.tensorplay.cn/learn/courses/lora-and-qlora-tuning/) |
+| `07.3` | [对齐对话语气：DPO 偏好优化与双盲情商评测](academy/preference-dpo-and-eq.ipynb)<br/><sub>Aligning Conversational Tone: DPO Preference Optimization & Dual-Blind EQ Evaluation</sub> | [![Open in Colab](https://www.tensorplay.cn/assets/badges/open-in-colab.svg)](https://colab.research.google.com/github/ohtensorplay/notebooks/blob/main/academy/preference-dpo-and-eq.ipynb) [![Open in ModelScope](https://www.tensorplay.cn/assets/badges/open-in-modelscope.svg)](https://modelscope.cn/notebook/share/import?url=https%3A%2F%2Fwww.tensorplay.cn%2Fnotebooks%2Fpreference-dpo-and-eq.ipynb) | [中文](https://www.tensorplay.cn/zh-CN/learn/courses/preference-dpo-and-eq/) · [EN](https://www.tensorplay.cn/learn/courses/preference-dpo-and-eq/) |
+| `07.4` | [图文多模态对话：视觉投影器与 mmproj 导出](academy/multimodal-vision-alignment.ipynb)<br/><sub>Multimodal Image-Text Chat: Vision Projectors & mmproj Export</sub> | [![Open in Colab](https://www.tensorplay.cn/assets/badges/open-in-colab.svg)](https://colab.research.google.com/github/ohtensorplay/notebooks/blob/main/academy/multimodal-vision-alignment.ipynb) [![Open in ModelScope](https://www.tensorplay.cn/assets/badges/open-in-modelscope.svg)](https://modelscope.cn/notebook/share/import?url=https%3A%2F%2Fwww.tensorplay.cn%2Fnotebooks%2Fmultimodal-vision-alignment.ipynb) | [中文](https://www.tensorplay.cn/zh-CN/learn/courses/multimodal-vision-alignment/) · [EN](https://www.tensorplay.cn/learn/courses/multimodal-vision-alignment/) |
+| `07.5` | [多端私密部署：桌面客户端、手机 App 与单卡 W4A16](academy/soulplay-multi-device-deploy.ipynb)<br/><sub>Private Multi-Device Deployment: Desktop Apps, Mobile & Single-GPU W4A16</sub> | [![Open in Colab](https://www.tensorplay.cn/assets/badges/open-in-colab.svg)](https://colab.research.google.com/github/ohtensorplay/notebooks/blob/main/academy/soulplay-multi-device-deploy.ipynb) [![Open in ModelScope](https://www.tensorplay.cn/assets/badges/open-in-modelscope.svg)](https://modelscope.cn/notebook/share/import?url=https%3A%2F%2Fwww.tensorplay.cn%2Fnotebooks%2Fsoulplay-multi-device-deploy.ipynb) | [中文](https://www.tensorplay.cn/zh-CN/learn/courses/soulplay-multi-device-deploy/) · [EN](https://www.tensorplay.cn/learn/courses/soulplay-multi-device-deploy/) |
+
+### 08 · 大模型推理性能分析与生产排障 / LLM Inference Profiling & Production Ops
+
+从 TTFT/TPOT 与连续批处理、显存与并发容量规划、分块预填充与无损投机解码，到流式网关限流与 OOM 排障，系统掌握生产级推理性能优化。  
+*Master production LLM serving end to end: TTFT/TPOT and continuous batching, VRAM and Little’s Law capacity sizing, chunked prefill and lossless speculative decoding, and resilient SSE gateways.*
+
+> **课程大纲页 / Course Syllabus**: [中文](https://www.tensorplay.cn/zh-CN/learn/paths/inference-perf-and-ops/) · [English](https://www.tensorplay.cn/learn/paths/inference-perf-and-ops/)
+
+| 编号 | 课时 Notebook / Lesson | 一键云端打开 / Cloud Launch | 在线实训页 / Studio |
+| :--- | :--- | :---: | :---: |
+| `08.1` | [推理核心指标：TTFT、TPOT 与连续批处理权衡](academy/ttft-tpot-and-batching.ipynb)<br/><sub>Core Serving Metrics: TTFT, TPOT & Continuous Batching</sub> | [![Open in Colab](https://www.tensorplay.cn/assets/badges/open-in-colab.svg)](https://colab.research.google.com/github/ohtensorplay/notebooks/blob/main/academy/ttft-tpot-and-batching.ipynb) [![Open in ModelScope](https://www.tensorplay.cn/assets/badges/open-in-modelscope.svg)](https://modelscope.cn/notebook/share/import?url=https%3A%2F%2Fwww.tensorplay.cn%2Fnotebooks%2Fttft-tpot-and-batching.ipynb) | [中文](https://www.tensorplay.cn/zh-CN/learn/courses/ttft-tpot-and-batching/) · [EN](https://www.tensorplay.cn/learn/courses/ttft-tpot-and-batching/) |
+| `08.2` | [显存容量规划：权重、KV 缓存与最大并发测算](academy/kv-memory-and-concurrency.ipynb)<br/><sub>VRAM Capacity Planning: Weights, KV Cache & Concurrency</sub> | [![Open in Colab](https://www.tensorplay.cn/assets/badges/open-in-colab.svg)](https://colab.research.google.com/github/ohtensorplay/notebooks/blob/main/academy/kv-memory-and-concurrency.ipynb) [![Open in ModelScope](https://www.tensorplay.cn/assets/badges/open-in-modelscope.svg)](https://modelscope.cn/notebook/share/import?url=https%3A%2F%2Fwww.tensorplay.cn%2Fnotebooks%2Fkv-memory-and-concurrency.ipynb) | [中文](https://www.tensorplay.cn/zh-CN/learn/courses/kv-memory-and-concurrency/) · [EN](https://www.tensorplay.cn/learn/courses/kv-memory-and-concurrency/) |
+| `08.3` | [消除长尾卡顿：分块预填充与投机解码原理](academy/chunked-prefill-and-speculative.ipynb)<br/><sub>Taming Tail Stalls: Chunked Prefill & Speculative Decoding</sub> | [![Open in Colab](https://www.tensorplay.cn/assets/badges/open-in-colab.svg)](https://colab.research.google.com/github/ohtensorplay/notebooks/blob/main/academy/chunked-prefill-and-speculative.ipynb) [![Open in ModelScope](https://www.tensorplay.cn/assets/badges/open-in-modelscope.svg)](https://modelscope.cn/notebook/share/import?url=https%3A%2F%2Fwww.tensorplay.cn%2Fnotebooks%2Fchunked-prefill-and-speculative.ipynb) | [中文](https://www.tensorplay.cn/zh-CN/learn/courses/chunked-prefill-and-speculative/) · [EN](https://www.tensorplay.cn/learn/courses/chunked-prefill-and-speculative/) |
+| `08.4` | [线上服务韧性：流式网关、多层限流与 OOM 排障](academy/production-gateway-and-guardrails.ipynb)<br/><sub>Production Resilience: SSE Gateways, Rate Limits & OOM Triage</sub> | [![Open in Colab](https://www.tensorplay.cn/assets/badges/open-in-colab.svg)](https://colab.research.google.com/github/ohtensorplay/notebooks/blob/main/academy/production-gateway-and-guardrails.ipynb) [![Open in ModelScope](https://www.tensorplay.cn/assets/badges/open-in-modelscope.svg)](https://modelscope.cn/notebook/share/import?url=https%3A%2F%2Fwww.tensorplay.cn%2Fnotebooks%2Fproduction-gateway-and-guardrails.ipynb) | [中文](https://www.tensorplay.cn/zh-CN/learn/courses/production-gateway-and-guardrails/) · [EN](https://www.tensorplay.cn/learn/courses/production-gateway-and-guardrails/) |
 
 ---
 
